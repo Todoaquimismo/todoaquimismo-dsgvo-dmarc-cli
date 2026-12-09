@@ -1,0 +1,6 @@
+[project]
+name = "todoaquimismo-dsgvo-dmarc-cli"
+version = "1.0.0"
+description = "Pure-Python GDPR/DSGVO & DMARC/SPF domain auditor CLI with anti-SSRF protection"
+license = {text = "MIT"}
+requires-python = ">=3.9"
